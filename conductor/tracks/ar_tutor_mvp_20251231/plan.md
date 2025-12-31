@@ -4,13 +4,13 @@ This plan outlines the development tasks for the Minimum Viable Product (MVP) of
 
 ---
 
-## Phase 1: Project Setup and Basic UI [checkpoint: ]
+## Phase 1: Project Setup and Basic UI [checkpoint: 2107425]
 
 - [x] Task: Initialize React Native project using Expo Go.
 - [x] Task: Set up basic project structure (screens, components, navigation).
 - [x] Task: Create a placeholder main screen with a "Start AR" button.
 - [x] Task: Create a placeholder for the AR view screen.
-- [~] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Basic UI' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Basic UI' (Protocol in workflow.md)
 
 ---
 
