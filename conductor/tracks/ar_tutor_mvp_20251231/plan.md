@@ -24,13 +24,13 @@ This plan outlines the development tasks for the Minimum Viable Product (MVP) of
 
 ---
 
-## Phase 3: Object Identification [checkpoint: ]
+## Phase 3: Object Identification [checkpoint: 76ee4cd]
 
 - [x] Task: Research and select a lightweight, pre-trained CoreML model for identifying a small set of household objects.
 - [x] Task: Integrate the CoreML model into the React Native application.
 - [x] Task: Implement camera feed processing to pass frames to the model for inference.
 - [x] Task: Implement logic to display the identified object's name on the screen when confidence is high.
-- [~] Task: Conductor - User Manual Verification 'Phase 3: Object Identification' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Object Identification' (Protocol in workflow.md)
 
 ---
 
