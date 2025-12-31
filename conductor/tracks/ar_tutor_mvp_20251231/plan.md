@@ -36,9 +36,9 @@ This plan outlines the development tasks for the Minimum Viable Product (MVP) of
 
 ## Phase 4: Tutorial Logic and Display [checkpoint: ]
 
-- [ ] Task: Hardcode the steps for a single tutorial (e.g., "Fix a leaky faucet").
-- [ ] Task: Implement a state machine or simple logic to manage the current step of the tutorial.
-- [ ] Task: Link the object identification result to trigger the start of the correct tutorial.
-- [ ] Task: Implement UI buttons ("Next", "Previous") to allow the user to navigate through the tutorial steps.
-- [ ] Task: Implement logic to display the corresponding AR overlay (the 3D arrow/highlight) at the correct position for each step.
-- [ ] Task: Conductor - User Manual Verification 'Phase 4: Tutorial Logic and Display' (Protocol in workflow.md)
+- [x] Task: Hardcode the steps for a single tutorial (e.g., "Fix a leaky faucet").
+- [x] Task: Implement a state machine or simple logic to manage the current step of the tutorial.
+- [x] Task: Link the object identification result to trigger the start of the correct tutorial.
+- [x] Task: Implement UI buttons ("Next", "Previous") to allow the user to navigate through the tutorial steps.
+- [x] Task: Implement logic to display the corresponding AR overlay (the 3D arrow/highlight) at the correct position for each step.
+- [~] Task: Conductor - User Manual Verification 'Phase 4: Tutorial Logic and Display' (Protocol in workflow.md)
