@@ -16,11 +16,11 @@ This plan outlines the development tasks for the Minimum Viable Product (MVP) of
 
 ## Phase 2: Core AR Functionality [checkpoint: ]
 
-- [ ] Task: Integrate an AR framework (e.g., ViroReact) into the Expo project.
-- [ ] Task: Implement basic AR scene rendering.
-- [ ] Task: Create a simple 3D model for an arrow or highlight to be used in the tutorial.
-- [ ] Task: Implement logic to place and orient the 3D model in the AR scene relative to a detected surface.
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core AR Functionality' (Protocol in workflow.md)
+- [x] Task: Integrate an AR framework (e.g., ViroReact) into the Expo project.
+- [x] Task: Implement basic AR scene rendering.
+- [x] Task: Create a simple 3D model for an arrow or highlight to be used in the tutorial.
+- [x] Task: Implement logic to place and orient the 3D model in the AR scene relative to a detected surface.
+- [~] Task: Conductor - User Manual Verification 'Phase 2: Core AR Functionality' (Protocol in workflow.md)
 
 ---
 
