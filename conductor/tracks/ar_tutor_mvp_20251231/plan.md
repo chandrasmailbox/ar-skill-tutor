@@ -1,0 +1,44 @@
+# Plan: AR Everyday Skill Tutor MVP
+
+This plan outlines the development tasks for the Minimum Viable Product (MVP) of the AR Everyday Skill Tutor.
+
+---
+
+## Phase 1: Project Setup and Basic UI [checkpoint: ]
+
+- [ ] Task: Initialize React Native project using Expo Go.
+- [ ] Task: Set up basic project structure (screens, components, navigation).
+- [ ] Task: Create a placeholder main screen with a "Start AR" button.
+- [ ] Task: Create a placeholder for the AR view screen.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Basic UI' (Protocol in workflow.md)
+
+---
+
+## Phase 2: Core AR Functionality [checkpoint: ]
+
+- [ ] Task: Integrate an AR framework (e.g., ViroReact) into the Expo project.
+- [ ] Task: Implement basic AR scene rendering.
+- [ ] Task: Create a simple 3D model for an arrow or highlight to be used in the tutorial.
+- [ ] Task: Implement logic to place and orient the 3D model in the AR scene relative to a detected surface.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core AR Functionality' (Protocol in workflow.md)
+
+---
+
+## Phase 3: Object Identification [checkpoint: ]
+
+- [ ] Task: Research and select a lightweight, pre-trained CoreML model for identifying a small set of household objects.
+- [ ] Task: Integrate the CoreML model into the React Native application.
+- [ ] Task: Implement camera feed processing to pass frames to the model for inference.
+- [ ] Task: Implement logic to display the identified object's name on the screen when confidence is high.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Object Identification' (Protocol in workflow.md)
+
+---
+
+## Phase 4: Tutorial Logic and Display [checkpoint: ]
+
+- [ ] Task: Hardcode the steps for a single tutorial (e.g., "Fix a leaky faucet").
+- [ ] Task: Implement a state machine or simple logic to manage the current step of the tutorial.
+- [ ] Task: Link the object identification result to trigger the start of the correct tutorial.
+- [ ] Task: Implement UI buttons ("Next", "Previous") to allow the user to navigate through the tutorial steps.
+- [ ] Task: Implement logic to display the corresponding AR overlay (the 3D arrow/highlight) at the correct position for each step.
+- [ ] Task: Conductor - User Manual Verification 'Phase 4: Tutorial Logic and Display' (Protocol in workflow.md)
